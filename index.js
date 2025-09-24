@@ -12,7 +12,7 @@ app.use(cors());
 // ==============================
 const config = {
     user: 'sa',
-    password: 'Safeerulla@123$', // Updated password
+    password: 'Password', // Updated password
     server: 'LAPTOP-M1KEO4CF\\SQL2022', // Updated server
     database: 'TEST2',
     options: {
